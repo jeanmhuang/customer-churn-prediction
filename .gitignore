@@ -1,0 +1,7 @@
+.venv/
+.python-packages/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+data/*.csv
+data/*.db

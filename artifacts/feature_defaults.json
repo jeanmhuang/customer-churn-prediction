@@ -1,0 +1,17 @@
+{
+  "senior_citizen": 0.0,
+  "tenure": 29.0,
+  "monthly_charges": 70.525,
+  "total_charges": 1404.975,
+  "service_count": 4.0,
+  "monthly_to_total_ratio": 0.03468390097518294,
+  "partner": "No",
+  "dependents": "No",
+  "phone_service": "Yes",
+  "internet_service": "Fiber optic",
+  "online_security": "No",
+  "tech_support": "No",
+  "contract": "Month-to-month",
+  "paperless_billing": "Yes",
+  "payment_method": "Electronic check"
+}

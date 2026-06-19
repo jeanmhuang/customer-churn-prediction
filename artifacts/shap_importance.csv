@@ -1,0 +1,31 @@
+feature,mean_abs_shap
+contract_Month-to-month,0.7428699
+monthly_charges,0.36108512
+monthly_to_total_ratio,0.35548958
+online_security_No,0.2967506
+tenure,0.23204988
+tech_support_No,0.19699173
+contract_Two year,0.17161638
+total_charges,0.15385973
+payment_method_Electronic check,0.1529569
+internet_service_Fiber optic,0.14225715
+paperless_billing_No,0.08013973
+senior_citizen,0.072708726
+contract_One year,0.065560415
+dependents_No,0.061836503
+service_count,0.05886333
+phone_service_No,0.050696764
+internet_service_DSL,0.033848587
+payment_method_Bank transfer (automatic),0.026110966
+payment_method_Mailed check,0.023948763
+payment_method_Credit card (automatic),0.018265102
+tech_support_Yes,0.017280236
+paperless_billing_Yes,0.014472174
+phone_service_Yes,0.013648387
+partner_No,0.009437833
+dependents_Yes,0.008264283
+internet_service_No,0.0056849597
+online_security_Yes,0.005345039
+partner_Yes,0.004900143
+tech_support_No internet service,0.0
+online_security_No internet service,0.0
